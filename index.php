@@ -107,7 +107,7 @@ while ($row = $result->fetch_assoc()) {
 
 <!-- Hero Section -->
 <div class="hero">
-  <h1>Welcome to 3Dollarweb</h1>
+  <h1>Welcome to 3Dollarweb Company</h1>
   <p>3Dollarweb is an event offering seamless solutions for users to create, manage events & buy tickets with ease.</p>
 </div>
 
