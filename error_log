@@ -1,0 +1,660 @@
+[22-Aug-2025 09:40:25 UTC] PHP Warning:  include(conf/config.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 09:40:25 UTC] PHP Warning:  include(conf/config.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 09:40:25 UTC] PHP Warning:  include(): Failed opening 'conf/config.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 09:40:25 UTC] PHP Warning:  Undefined variable $mysqli in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 5
+[22-Aug-2025 09:40:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 5
+[22-Aug-2025 10:31:41 UTC] PHP Warning:  include(conf/config.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 10:31:41 UTC] PHP Warning:  include(conf/config.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 10:31:41 UTC] PHP Warning:  include(): Failed opening 'conf/config.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 2
+[22-Aug-2025 10:31:41 UTC] PHP Warning:  Undefined variable $mysqli in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 6
+[22-Aug-2025 10:31:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 6
+[23-Aug-2025 08:52:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 08:54:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 08:57:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 09:04:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 09:07:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 09:08:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 09:13:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:28
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(28): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 28
+[23-Aug-2025 09:17:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:38
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(38): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 38
+[23-Aug-2025 09:18:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:38
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(38): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 38
+[23-Aug-2025 09:21:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'phone' in 'INSERT INTO' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:38
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(38): mysqli->prepare('INSERT INTO eti...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 38
+[23-Aug-2025 19:21:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:34 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:38 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:41 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:44 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:51 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:55 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:21:59 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:03 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:07 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:10 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:18 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:22 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:25 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:29 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:32 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:35 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:38 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:42 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:45 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:52 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:55 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:22:58 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:01 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:11 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:18 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:21 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:24 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:28 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(59): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 19:27:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(69): sendTicketEmail('info@3dollarweb...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 20:15:19 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(69): sendTicketEmail('opanogeorge7@gm...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 20:25:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:33
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(69): sendTicketEmail('opanogeorge7@gm...', '%PDF-1.7\n1 0 ob...')
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 33
+[23-Aug-2025 20:32:50 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:32:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:32:54 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:32:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:32:57 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:32:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:01 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:04 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:07 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:11 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:14 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:18 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:22 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:26 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:30 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:34 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:38 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:42 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:47 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:51 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/admin/ticket_mailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php on line 4
+[23-Aug-2025 20:33:55 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:33:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:33:58 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:33:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:33 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:37 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:41 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:44 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:47 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:51 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:56 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:34:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:00 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:04 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:08 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:12 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:16 UTC] PHP Warning:  require_once(/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[23-Aug-2025 20:35:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/libs/tcpdf/tcpdf.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php:3
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/payment_status.php(4): require_once()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/ticket_mailer.php on line 3
+[24-Aug-2025 06:56:30 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 6
+[24-Aug-2025 06:56:39 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 6
+[24-Aug-2025 07:00:24 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:6
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 6
+[24-Aug-2025 07:08:42 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:09:16 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:09:30 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:09:30 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:09:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:09:31 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 16
+[24-Aug-2025 07:10:02 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 21
+[24-Aug-2025 07:12:33 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:12
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 12
+[24-Aug-2025 07:12:35 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php:12
+Stack trace:
+#0 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/mail_test.php on line 12
+[24-Aug-2025 12:22:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:24:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:25:57 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:26:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:26:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:26:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:26:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:26:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[24-Aug-2025 12:29:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/index.php on line 98
+[25-Aug-2025 15:14:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'INV-1756134832593-7672' for key 'reference' in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php:49
+Stack trace:
+#0 /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php(49): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/stk_push.php on line 49
+[26-Aug-2025 09:23:12 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:23:12 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:23:12 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:48 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:48 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:48 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:52 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:26:53 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 46
+[26-Aug-2025 09:27:35 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:27:35 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:27:35 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:27:50 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:27:50 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:27:50 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:28:13 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:28:13 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:28:13 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:31:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 35
+[26-Aug-2025 09:31:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 35
+[26-Aug-2025 09:31:10 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 35
+[26-Aug-2025 09:31:42 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:31:42 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:31:42 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:33:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:33:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:33:53 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:34:12 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:34:12 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:34:12 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:08 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:08 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:08 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:57 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:57 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:38:57 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:40:44 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:40:44 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:40:44 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:41:28 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:41:28 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:41:28 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:42:09 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:42:09 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:42:09 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:47:29 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:47:29 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 09:47:29 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:52:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:52:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:52:02 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:59:15 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:59:15 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 10:59:15 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:10:06 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:10:06 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:10:06 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:12:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:12:53 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 11:12:53 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 12:23:15 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 12:23:15 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[26-Aug-2025 12:23:15 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[27-Aug-2025 09:19:27 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[27-Aug-2025 09:19:27 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[27-Aug-2025 09:19:27 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:03 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:03 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:03 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:07 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:08 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:08 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 18:50:08 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:34 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:34 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:34 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:55 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:55 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[28-Aug-2025 19:01:55 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:02 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 05:00:10 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 09:05:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 09:05:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 09:05:02 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/tumainiscetickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 15:28:03 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 15:28:03 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 15:28:03 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50
+[29-Aug-2025 15:35:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:35:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:35:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:35:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:37:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:37:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:39:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:41:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:6
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(6): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 6
+[29-Aug-2025 15:43:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:12
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(12): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 12
+[29-Aug-2025 15:43:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:12
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(12): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 12
+[29-Aug-2025 15:43:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:12
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(12): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 12
+[29-Aug-2025 15:45:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dollarwe_etickets.events' doesn't exist in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php:18
+Stack trace:
+#0 /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php(18): mysqli->query('SELECT * FROM e...')
+#1 {main}
+  thrown in /home1/dollarwe/e-tickets.3dollarweb.co.ke/index.php on line 18
+[09-Sep-2025 19:57:14 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50
+[09-Sep-2025 19:57:14 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50
+[09-Sep-2025 19:57:14 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/dollarwe/e-tickets.3dollarweb.co.ke/events.php on line 50

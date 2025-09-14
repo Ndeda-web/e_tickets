@@ -1,0 +1,7 @@
+[2025-08-16 12:45:26] Method: GET
+[2025-08-16 12:45:26] Content-Type: 
+[2025-08-16 12:45:26] Raw body: 
+[2025-08-16 12:45:26] Parsed $_POST: []
+[2025-08-16 12:45:26] ❌ Invalid request method
+2025-08-16 12:50:19 METHOD=GET URI=/client/add_category
+2025-08-16 12:53:58 METHOD=GET URI=/client/add_category

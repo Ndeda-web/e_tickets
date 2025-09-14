@@ -1,0 +1,12 @@
+==== ITEM ISSUE RECEIPT ====
+IRQ Number: IRQ896677
+Item: Tonner 150A
+Quantity: 2 Pcs
+Serial: HJGDFKLI
+Issued By: jootrh
+Received By: jjj
+Issuing Dept: ICT
+Receiving Dept: NBU
+Date: 2025-08-17
+Remarks: gdgdgd
+===========================

@@ -1,0 +1,27 @@
+<?php
+return [
+    0 => "Inpatient rebates",
+    1 => "Surgeries",
+    2 => "Maternity",
+    3 => "Oncology",
+    4 => "MRI",
+    5 => "CT Scan",
+    6 => "Renal (Dialysis)",
+    7 => "Echo",
+    8 => "Doppler Ultrasound",
+    9 => "Obstetric ultrasound",
+    10 => "HBA1C",
+    11 => "FNA",
+    12 => "Histology",
+    13 => "PSA",
+    14 => "EATFMAR",
+    15 => "Ambulance",
+    16 => "Abdominal ultrasound",
+    17 => "Lab work",
+    18 => "Anti-D",
+    19 => "CBC",
+    20 => "Consultation",
+    21 => "HER",
+    22 => "UEC",
+    23 => "EEG"
+];

@@ -1,0 +1,12 @@
+==== ITEM ISSUE RECEIPT ====
+IRQ Number: IRQ12345
+Item: Toner 17A
+Quantity: 1 Pcs
+Serial: FDGDJDK
+Issued By: jootrh
+Received By: ouma
+Issuing Dept: ICT
+Receiving Dept: Admin
+Date: 2025-08-17
+Remarks: ddg
+===========================

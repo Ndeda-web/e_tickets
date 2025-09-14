@@ -1,0 +1,41 @@
+<!-- choose-login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Choose Login</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: 'Inter', sans-serif;
+    }
+    .login-choice {
+      background: white;
+      border-radius: 10px;
+      padding: 2rem 3rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      text-align: center;
+    }
+    .login-choice h2 {
+      margin-bottom: 2rem;
+    }
+    .login-choice a {
+      margin: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-choice">
+    <h2>Continue As</h2>
+    <a href="admin/pages_login.php" class="btn btn-primary btn-lg">Admin</a>
+    <a href="client/pages_login.php" class="btn btn-outline-primary btn-lg">Staff</a>
+  </div>
+
+</body>
+</html>
