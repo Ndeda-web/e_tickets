@@ -26,33 +26,43 @@ while ($row = $result->fetch_assoc()) {
   <link rel="icon" type="image/jpeg" href="client/files/hospital_logo.jpg">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
-  <style>
-    body { font-family: 'Poppins', sans-serif; background: #f4f6f9; color: #222; }
-    .hero { background: linear-gradient(135deg, #0d6efd, #6610f2); color: #fff; text-align: center; padding: 80px 20px; margin-bottom: 50px; border-radius: 0 0 40px 40px; }
-    .hero h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 15px; }
-    .section-title { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; text-align: center; margin-bottom: 30px; color: #0d1b2a; }
-    .event-card { border-radius: 20px; background: #fff; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 20px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; position: relative; }
-    .event-card:hover { transform: translateY(-8px); box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
-    .event-banner { width: 100%; height: 220px; object-fit: cover; }
-    .event-date-badge { position: absolute; top: 12px; left: 12px; background: #0d6efd; color: #fff; font-weight: 600; padding: 6px 12px; border-radius: 12px; font-size: 0.9rem; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
-    .share-btn { position: absolute; top: 12px; right: 12px; background: #fff; border: none; border-radius: 50%; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(0,0,0,0.15); cursor: pointer; }
-    .event-body { padding: 15px; flex-grow: 1; display: flex; flex-direction: column; }
-    .event-body h5 { font-weight: 700; font-size: 1.1rem; margin-bottom: 6px; color: #0d1b2a; }
-    .event-body .organized { font-size: 0.85rem; color: #444; margin-bottom: 6px; }
-    .event-body .location { font-size: 0.85rem; color: #888; margin-bottom: 10px; }
-    .buy-btn { background: linear-gradient(90deg, #0d6efd, #6610f2); color: #fff; border: none; border-radius: 10px; padding: 8px 16px; font-weight: 500; transition: 0.3s; width: 100%; text-align: center; margin-top: auto; }
-    .buy-btn:hover { opacity: 0.9; }
-  </style>
+  <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
 
 <!-- Navbar -->
-<?php //include("navbar.php"); ?> 
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="navbar-container mx-auto">
+    <a class="navbar-brand fw-bold text-white" href="index.php">
+      <i class="bi bi-ticket-perforated-fill me-1 text-primary"></i> 3Dollarweb
+    </a>
+    <button class="navbar-toggler text-white border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <i class="bi bi-list fs-1"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item px-2"><a class="nav-link <?= basename($_SERVER['PHP_SELF'])=='index.php'?'active':'' ?>" href="index.php">Home</a></li>
+        <li class="nav-item px-2"><a class="nav-link <?= basename($_SERVER['PHP_SELF'])=='events.php'?'active':'' ?>" href="events.php">Events</a></li>
+        <li class="nav-item px-2"><a class="nav-link <?= basename($_SERVER['PHP_SELF'])=='about.php'?'active':'' ?>" href="about.php">About Us</a></li>
+        <li class="nav-item px-2"><a class="nav-link <?= basename($_SERVER['PHP_SELF'])=='contact.php'?'active':'' ?>" href="contact.php">Contact Us</a></li>
+      </ul>
+      <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
+        <a href="login.php" class="btn btn-outline-light me-2">Login</a>
+        <a href="signup.php" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
 
 <!-- Hero Section -->
 <div class="hero">
   <h1>Discover All Events</h1>
   <p>Find exciting events ticketed by 3Dollarweb — concerts, fundraisers, conferences & more!</p>
+  <div class="hero-wave">
+    <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#e0f7fa" fill-opacity="1" d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,53.3C672,53,768,75,864,80C960,85,1056,75,1152,69.3C1248,64,1344,64,1392,64L1440,64L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+    </svg>
+  </div>
 </div>
 
 <!-- Search Bar -->
